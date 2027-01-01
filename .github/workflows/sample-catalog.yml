@@ -78,7 +78,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       # 래퍼 없이 이 버전의 Gradle 을 PATH 에 둔다. 캐시는 끈다 (의존성이 AGP 뿐이라 매번 받아도 되고, 캐시 기능 일부는 독점 라이브러리다).
-      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           gradle-version: "9.8.2"
           cache-disabled: true
